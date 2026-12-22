@@ -1,7 +1,10 @@
 -- Rex configuration: Lua 5.1. Runs top to bottom on each load.
 
 local windows = os.getenv("OS") == "Windows_NT"
-rex.set("open.handlers.*", "com.superlogical.viewer.file")
+-- Older servers lack file handlers, even when the installed CLI is newer.
+if rex.set and rex.fs then
+  rex.set("open.handlers.*", "com.superlogical.viewer.file")
+end
 
 -- Only send editing keys to the zsh process that advertised an active ZLE.
 local function write_prompt(ctx, data)
