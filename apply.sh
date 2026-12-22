@@ -13,6 +13,7 @@ fi
 is_installed() {
   local package="$1"
   case "$package" in
+    rex) ./apply-rex.sh --check ;;
     agents) return 0 ;;
     helix) command -v hx >/dev/null 2>&1 ;;
     nushell) command -v nu >/dev/null 2>&1 ;;
@@ -41,6 +42,10 @@ fi
 for dir in */; do
   package="${dir%/}"
   [[ "$package" == ".git" ]] && continue
+  if [[ $package == rex ]]; then
+    ./apply-rex.sh
+    continue
+  fi
   echo "Stowing $package (adopting existing files)..."
   stow -Rv --adopt --ignore='\.DS_Store' --ignore='output-styles' "$package"
 done
