@@ -27,3 +27,7 @@ if [[ -n $REX_BLOCK ]]; then
   add-zle-hook-widget line-init _rex_prompt_start
   add-zle-hook-widget line-finish _rex_prompt_finish
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/thomas/.local/bin:$PATH"

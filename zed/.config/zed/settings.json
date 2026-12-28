@@ -7,6 +7,13 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "which_key": {
+    "enabled": true
+  },
+  "helix_mode": false,
+  "gutter": {
+    "line_numbers": true
+  },
   "diff_view_style": "unified",
   "accessible_mode": false,
   "hard_tabs": false,
@@ -28,6 +35,8 @@
     "button": false,
   },
   "toolbar": {
+    "agent_review": true,
+    "selections_menu": true,
     "quick_actions": false,
     "code_actions": false,
     "breadcrumbs": false,
@@ -42,6 +51,7 @@
   "cli_default_open_behavior": "new_window",
   "show_edit_predictions": true,
   "edit_predictions": {
+    "button": false,
     "mode": "subtle",
     "provider": "zed",
     "codestral": {
@@ -125,6 +135,10 @@
   },
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "terminal": {
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "copy_on_select": true,
     "option_as_meta": true,
     "button": false,
     "show_count_badge": false,
@@ -215,6 +229,7 @@
     "button": false,
   },
   "title_bar": {
+    "show": "always",
     "show_onboarding_banner": false,
     "show_branch_status_icon": true,
     "show_branch_name": true,
@@ -276,7 +291,7 @@
   "ui_font_family": "Alef",
   "buffer_font_size": 15,
   "theme": "Gruber Darker",
-  "show_whitespaces": "all",
+  "show_whitespaces": "boundary",
   "wrap_guides": [80],
   "experimental.theme_overrides": {
     "editor.invisible": "#374039"

@@ -7,3 +7,6 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
+[delta]
+	syntax-theme = rex
+	dark = true

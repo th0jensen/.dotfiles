@@ -275,6 +275,21 @@ manager.setup({
     config = function() dofile(tr3x_dir .. "/actions.lua") end,
   },
   { "kevinswiber/worktrees.rex", opts = {} },
+  {
+    dir = home .. "/opt/zex",
+    build = "sh scripts/build.sh",
+    opts = {
+      bin = bin .. "zex" .. suffix,
+      theme = "gruber-darker",
+      keymap = "vim",
+      whitespace = "leading",
+      wrap = true,
+      line_numbers = "absolute",
+      git_gutter = true,
+      default_handler = true,
+      reuse_pane = true,
+    },
+  },
 }, {
   install = { missing = true },
   git = { timeout = 900 }, -- Allow time for Cargo fallbacks.
