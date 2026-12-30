@@ -277,7 +277,7 @@ manager.setup({
   { "kevinswiber/worktrees.rex", opts = {} },
   {
     dir = home .. "/opt/zex",
-    build = "sh scripts/build.sh",
+    build = windows and powershell("& ./scripts/build.ps1") or "sh scripts/build.sh",
     opts = {
       bin = bin .. "zex" .. suffix,
       theme = "gruber-darker",
