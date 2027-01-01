@@ -1,0 +1,8 @@
+{
+  "clutch.rex": { "branch": "main", "commit": "7180d927149c07933d3355724f91f23ef6ae1eb6", "url": "https://github.com/kevinswiber/clutch.rex.git" },
+  "crabdash": { "branch": "master", "commit": "ab9fb7ab4a38fea137c554de9203d3397fa11414", "url": "https://github.com/th0jensen/crabdash.git" },
+  "leaf": { "branch": "main", "commit": "0e4e865793c7d368a2bcc3e50361834e56ce228d", "url": "https://github.com/DeepanshuMishraa/leaf.git" },
+  "tr3x": { "branch": "master", "commit": "920b5a312953c4a6e7ee3788c2574fba69a000aa", "url": "https://github.com/macnason/tr3x.git" },
+  "worktrees.rex": { "branch": "main", "commit": "4dc8a34c149dd83dea7e3f954bc6471d6d975677", "url": "https://github.com/kevinswiber/worktrees.rex.git" },
+  "zex": { "branch": "master", "commit": "6e0406295f44a86356ed3b7a7e5e498f2ae7d076", "url": "https://github.com/th0jensen/zex.git" }
+}
